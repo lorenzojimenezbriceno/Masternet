@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MasterNet.Domain/MasterNet.Domain.csproj" />
+    <Project Path="src/MasterNet.Persistence/MasterNet.Persistence.csproj" />
+    <Project Path="src/MasterNet.WebApi/MasterNet.WebApi.csproj" />
+  </Folder>
+</Solution>
