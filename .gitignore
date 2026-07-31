@@ -1,81 +1,141 @@
 ## #######################################################
 ## ASP.NET Core Web API & C# GitIgnore Template
 ## #######################################################
+############################
+# Build Folders
+############################
 
-# Build and Output Directories
 [Bb]in/
-[Oo]bg/
 [Oo]bj/
-[Log]/
-[Logs]/
-极/
-x64/
-x86/
-bld/
 [Dd]ebug/
 [Rr]elease/
-
-# Core .NET and MSBuild Artifacts
-*.user
-*.userosscache
-*.suo
-*.sln.docstates
-*.userprefs
-*.ide/
-.metadata/
-project.lock.json
-project.fragment.lock.json
 artifacts/
+publish/
 
-# Secrets and Local Configurations (CRITICAL FOR SECURITY)
-# Prevents committing local secrets or machine-specific configs
-*appsettings.Development.json
-*appsettings.Local.json
-secrets.json
-.secrets/
-*.pem
-*.pfx
-*.key
+############################
+# Visual Studio
+############################
 
-# Visual Studio / Roslyn / MSBuild Cache
 .vs/
-[Tt]est[搁][结果]/
-[Tt]est[搁][成果]/
-*.cache
-!*.[Cc]ache/
-*.opendb
-*.tlog
-*.dbmdl
-*.dbproj.schemaview
+*.user
+*.suo
+*.userprefs
+*.rsuser
+*.sln.docstates
 
-# JetBrains Rider & IntelliJ IDE
+############################
+# Rider / ReSharper
+############################
+
 .idea/
-*.sln.iml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
 
-# Visual Studio Code
+############################
+# VS Code
+############################
+
 .vscode/
-!.vscode/extensions.json
-!.vscode/launch.json
-!.vscode/tasks.json
 
-# NuGet Packages & Dependencies
-*.nuget.props
-*.nuget.targets
+############################
+# Test Results
+############################
+
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+############################
+# NuGet
+############################
+
+*.nupkg
+*.snupkg
 packages/
-!packages/repositories.config
 
-# Node.js / Frontend Artifacts (If using a SPA proxy/Yarp)
+############################
+# Logs
+############################
+
+*.log
+logs/
+*.tlog
+
+############################
+# ASP.NET Core
+############################
+
+appsettings.Development.json
+secrets.json
+
+############################
+# IIS Express
+############################
+
+iisexpress/
+
+############################
+# Node.js (if used)
+############################
+
 node_modules/
 npm-debug.log*
+yarn-debug.log*
 yarn-error.log*
 
-# Docker Artifacts
-.dockerignore
-# Keep the actual Dockerfile, but ignore docker-compose overrides if user-specific
-# docker-compose.override.yml
+############################
+# OS Generated Files
+############################
 
-# Operating System Specific
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Desktop.ini
+desktop.ini
+
+############################
+# Database Files
+############################
+
+# *.mdf
+# *.ldf
+# *.db
+# *.sqlite
+# *.sqlite3
+
+############################
+# Publish Profiles
+############################
+
+*.pubxml.user
+
+############################
+# Azure
+############################
+
+PublishScripts/
+
+############################
+# Generated Files
+############################
+
+Generated_Code/
+
+############################
+# BenchmarkDotNet
+############################
+
+BenchmarkDotNet.Artifacts/
+
+############################
+# Docker
+############################
+
+docker-compose.override.yml
+
+############################
+# Local Environment
+############################
+
+.env
+.env.*
