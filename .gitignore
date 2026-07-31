@@ -1,28 +1,81 @@
-# Angular specific
-/dist/
-/out-tsc/
-/tmp/
-/coverage/
-/e2e/test-output/
-/.angular/
-.angular/
+## #######################################################
+## ASP.NET Core Web API & C# GitIgnore Template
+## #######################################################
 
-# Node modules and dependency files
-/node_modules/
-/package-lock.json
-/yarn.lock
+# Build and Output Directories
+[Bb]in/
+[Oo]bg/
+[Oo]bj/
+[Log]/
+[Logs]/
+极/
+x64/
+x86/
+bld/
+[Dd]ebug/
+[Rr]elease/
 
-# Environment files
-/.env
+# Core .NET and MSBuild Artifacts
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+*.userprefs
+*.ide/
+.metadata/
+project.lock.json
+project.fragment.lock.json
+artifacts/
 
-# Angular CLI and build artefacts
-/.angular-cli.json
-/.ng/
+# Secrets and Local Configurations (CRITICAL FOR SECURITY)
+# Prevents committing local secrets or machine-specific configs
+*appsettings.Development.json
+*appsettings.Local.json
+secrets.json
+.secrets/
+*.pem
+*.pfx
+*.key
 
-# TypeScript cache
-*.tsbuildinfo
+# Visual Studio / Roslyn / MSBuild Cache
+.vs/
+[Tt]est[搁][结果]/
+[Tt]est[搁][成果]/
+*.cache
+!*.[Cc]ache/
+*.opendb
+*.tlog
+*.dbmdl
+*.dbproj.schemaview
 
-# Logs
+# JetBrains Rider & IntelliJ IDE
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# NuGet Packages & Dependencies
+*.nuget.props
+*.nuget.targets
+packages/
+!packages/repositories.config
+
+# Node.js / Frontend Artifacts (If using a SPA proxy/Yarp)
+node_modules/
 npm-debug.log*
-yarn-debug.log*
 yarn-error.log*
+
+# Docker Artifacts
+.dockerignore
+# Keep the actual Dockerfile, but ignore docker-compose overrides if user-specific
+# docker-compose.override.yml
+
+# Operating System Specific
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
